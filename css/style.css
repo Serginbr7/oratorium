@@ -1,0 +1,28 @@
+:root{--bg:#efe3c6;--paper:#f6ecd3;--ink:#2a1b10;--gold:#8c6a22;--bronze:#6b4a1f;--red:#7a1f1a;--line:#b99a55}
+@media(prefers-color-scheme:dark){:root{--bg:#1d1610;--paper:#2a2016;--ink:#eadcb8;--gold:#c9a455;--bronze:#b08a4a;--red:#d27a6c;--line:#7a6232}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.15rem/1.65 "EB Garamond",Garamond,Georgia,serif}
+a{color:var(--red)}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1,h2,h3,.brand{font-family:"UnifrakturCook","Old English Text MT",Georgia,serif;font-weight:400;color:var(--red)}
+header.top{border-bottom:3px double var(--line);background:var(--paper);padding:.6rem 1rem;text-align:center}
+.brand{font-size:2.4rem;text-decoration:none;display:block;line-height:1.1}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem 1.2rem;margin-top:.3rem}
+nav a{color:var(--bronze);text-decoration:none;padding:.3rem .2rem;border-bottom:1px solid transparent}
+nav a[aria-current=page],nav a:hover{border-color:var(--gold);color:var(--ink)}
+main{max-width:46rem;margin:1.2rem auto;padding:1.2rem 1.4rem 2rem;background:var(--paper);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:5px}
+.sep{text-align:center;color:var(--gold);margin:1rem 0;letter-spacing:.6em}
+.btn{font:inherit;background:transparent;color:var(--bronze);border:1px solid var(--gold);padding:.4rem .9rem;cursor:pointer;min-height:2.6rem}
+.btn:hover{background:var(--gold);color:var(--paper)}
+.bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.latin{font-style:italic}.pre{white-space:pre-line}
+.meta{color:var(--bronze);margin:.2rem 0}.note{font-size:.95rem;color:var(--bronze);border-left:3px solid var(--gold);padding-left:.7rem}
+details{border-top:1px solid var(--line);padding:.5rem 0}summary{cursor:pointer;font-size:1.25rem;color:var(--red)}
+.prog{height:.7rem;border:1px solid var(--gold);margin:.5rem 0}.prog i{display:block;height:100%;background:var(--gold);width:0}
+label.chk{display:flex;gap:.6rem;align-items:flex-start;margin:.3rem 0}input[type=checkbox]{width:1.3rem;height:1.3rem;accent-color:var(--bronze);margin-top:.3rem}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}.cal .h{text-align:center;color:var(--bronze);font-size:.9rem}
+.cal button{font:inherit;min-height:3.2rem;background:transparent;border:1px solid var(--line);color:var(--ink);cursor:pointer;padding:.1rem;position:relative}
+.cal button.sun{color:var(--red)}.cal button.sel{background:var(--gold);color:var(--paper)}.cal button.f1{font-weight:700;border:2px solid var(--gold)}
+.cal button i{position:absolute;right:3px;bottom:3px;width:.55rem;height:.55rem;border-radius:50%;border:1px solid var(--ink)}
+.c-white{background:#fff}.c-red{background:#a22}.c-green{background:#3a7a3a}.c-violet{background:#6a3a8a}.c-black{background:#000}.c-rose{background:#e8a0b0}
+.prayer{border-top:1px solid var(--line);padding:.6rem 0}
+@media(max-width:520px){main{margin:.6rem;padding:1rem}.brand{font-size:2rem}}

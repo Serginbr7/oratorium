@@ -1,0 +1,14 @@
+// Itens: [rótulo PT, rótulo LA, id da oração (opcional)]. Itens sem id: texto ainda não incluído em data/prayers.js.
+const S=["Sinal da Cruz","Signum Crucis","sinal"],PN=["Pai-Nosso","Pater Noster","pater"],AV=["Ave-Maria","Ave Maria","ave"],CT=["Ato de Contrição","Actus Contritionis","contricao"],AG=["Oração ao Anjo da Guarda","Angelus Custos","anjo"],AN=["Angelus","Angelus Domini","angelus"];
+window.ROUTINE=[
+{t:"06:30",h:["Ao despertar","Ad expergiscendum"],i:[S,["Oferecimento do dia","Oblatio diei"],PN,AV,["Credo","Credo","credo"],["Atos de Fé, Esperança e Caridade","Actus fidei, spei, caritatis"],AG]},
+{t:"07:00",h:["Antes do trabalho","Ante laborem"],i:[["Veni Sancte Spiritus","Veni Sancte Spiritus","veni"],["Oração a São José","Oratio ad S. Ioseph"],["Oferecimento das atividades profissionais","Oblatio operum"]]},
+{t:"09:00",h:["Primeira pausa","Prima pausa"],i:[AV,["Invocações ao Sagrado Coração","Invocationes Sacratissimo Cordi"],["Oferecimento do trabalho pelas almas do Purgatório","Oblatio pro animabus Purgatorii"]]},
+{t:"10:30",h:["Exame breve","Brevis examen"],i:[["Breve exame de consciência","Brevis examen conscientiae"],CT,["Meu Jesus, misericórdia!","Iesu, miserere mei","jac"]]},
+{t:"12:00",h:["Angelus","Angelus"],i:[AN,["Ação de graças","Gratiarum actio"],["Oração pelo Santo Padre","Oratio pro Summo Pontifice"]]},
+{t:"13:30",h:["Retorno ao trabalho","Reditus ad laborem"],i:[["Invocação ao Espírito Santo","Invocatio Spiritus Sancti","veni"],["Jaculatória mariana","Ejaculatio mariana"],["Oferecimento das atividades da tarde","Oblatio operum vespertinorum"]]},
+{t:"15:00",h:["Hora da Misericórdia","Hora Misericordiae"],i:[["Meditação da Paixão de Nosso Senhor","Meditatio Passionis"],["“Jesus, eu confio em Vós” (3 vezes)","Iesu, in te confido (ter)","jac"],["Terço da Divina Misericórdia (opcional)","Coronula Divinae Misericordiae"]]},
+{t:"18:00",h:["Angelus vespertino","Angelus vespertinus"],i:[["__ANG__"],["Salve-Rainha","Salve Regina","salve"],["Ação de graças","Gratiarum actio"]]},
+{t:"20:30",h:["Devoção noturna","Devotio vespertina"],i:[["__NOITE__"]]},
+{t:"21:30",h:["Antes de dormir","Ante somnum"],i:[["Exame de consciência","Examen conscientiae"],CT,["Três Ave-Marias","Ter Ave Maria","ave"],AG,["Entrega do descanso a Deus","Commendatio quietis Deo"]]}];
+window.NOITE=[["Ladainha do Sagrado Coração de Jesus e oração pelas almas do Purgatório","Litaniae SS. Cordis Iesu et oratio pro defunctis"],["Ladainha de São José","Litaniae S. Ioseph"],["Ladainha de São Miguel Arcanjo","Litaniae S. Michaelis Archangeli"],["Visita espiritual ao Santíssimo Sacramento","Visitatio spiritualis SS. Sacramenti"],["Meditação da Paixão de Nosso Senhor","Meditatio Passionis Domini"],["Santo Rosário em honra da Santíssima Virgem","Rosarium B.M.V."],["Devoção à Santíssima Trindade e ação de graças pela Santa Missa","Devotio SS. Trinitati et gratiarum actio pro Missa"]];
